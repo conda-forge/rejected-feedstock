@@ -1,16 +1,16 @@
 {% set name = "rejected" %}
-{% set version = "3.23.1" %}
+{% set version = "4.1.0" %}
 
 package:
   name: {{ name }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/r/rejected/{{ name }}-{{ version }}.tar.gz
-  sha256: d56047a549037463b9a3a64e8c75a3f0e08c3209ece3a0ed53b8e4131b4d3678
+  url: https://files.pythonhosted.org/packages/source/r/rejected/{{ name }}-{{ version }}.tar.gz
+  sha256: b4a8d04b6c7392ec7aa4a5531e7e9b869c99ef5d0126ac96eb31a6ab71b77f68
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: python -m pip install --no-deps --ignore-installed . -vvv
   entry_points:
